@@ -16,8 +16,12 @@ config.window_background_image_hsb = {
 config.window_background_opacity = 1
 
 config.font = wezterm.font 'Hack Nerd Font Mono'
+-- config.font = wezterm.font 'OpenMono Nerd'
+-- config.font = wezterm.font 'OpenMono Kinky'
+
 -- L_OS is set in .zprofile-$(hostname -s)
 if (os.getenv("L_OS") == "Linux") then
+  config.font = wezterm.font 'Hack Nerd Font Mono'
   config.font_size = 12
 else
   config.font_size = 16

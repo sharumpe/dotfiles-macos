@@ -1,0 +1,14 @@
+
+
+# Themes in ~/.config/ghostty/themes
+theme = "tokyo-night"
+
+# We're using OpenMono Nerd, nerd
+font-family = "OpenMono Nerd"
+font-size = 16
+
+background = "#000"
+background-image = "~/Pictures/Backgrounds/pink_sunset_bike_uhd.jpg"
+background-image-opacity = 0.5
+
+

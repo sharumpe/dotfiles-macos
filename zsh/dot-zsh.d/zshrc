@@ -145,3 +145,9 @@ bindkey -M viins '^[/' vi-search-fix
 # History should be longer!
 HISTSIZE=1000000
 SAVEHIST=$HISTSIZE
+
+# Added by Kiri: its docker and kiri commands (kiri setup --uninstall removes this)
+case ":$PATH:" in *":$HOME/.kiri/bin:"*) ;; *) export PATH="$PATH:$HOME/.kiri/bin" ;; esac
+
+# To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
+[[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
